@@ -1,0 +1,11 @@
+# https://www.robotstxt.org/
+
+User-agent: *
+Allow: /
+
+# Block access to private folders (like your Next.js build files)
+Disallow: /_next/
+Disallow: /private/
+
+# Link to your sitemap
+Sitemap: https://mednode.cloud/sitemap.xml
